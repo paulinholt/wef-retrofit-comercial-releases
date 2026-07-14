@@ -1,4 +1,3 @@
-# WEF Retrofit Comercial — Release Feed
+# Release Feed
 
-Velopack auto-update feed. Installers are published automatically by `scripts/pack.ps1`.
-Do not edit manually.
+Velopack auto-update feed. Installers are published automatically. Do not edit manually.
